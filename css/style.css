@@ -1437,36 +1437,69 @@ input[type="password"]::-webkit-credentials-auto-fill-button {
     text-decoration:underline;
 
 }
-/* =========================
-   スマホ対応
-========================= */
+/* ==========================================
+   Smartphone Layout
+========================================== */
 
-@media screen and (max-width: 768px){
+@media screen and (max-width:768px){
 
-    /* ---------- ヘッダー ---------- */
+    body{
+
+        overflow-x:hidden;
+
+    }
+
+    /* ---------- Header ---------- */
 
     .header{
 
+        display:flex;
         flex-wrap:wrap;
-        gap:10px;
+        align-items:center;
+        gap:12px;
         padding:15px;
+
+    }
+
+    .menu{
+
+        font-size:30px;
 
     }
 
     .logo{
 
-        font-size:40px;
+        font-size:32px;
+
+        flex:1;
+
+        white-space:nowrap;
 
     }
 
     .search{
 
         order:3;
+
         width:100%;
+
+        max-width:none;
+
+        margin:0;
 
     }
 
     .search input{
+
+        font-size:16px;
+
+        height:46px;
+
+    }
+
+    .search button{
+
+        width:60px;
 
         font-size:18px;
 
@@ -1474,52 +1507,175 @@ input[type="password"]::-webkit-credentials-auto-fill-button {
 
     .icons{
 
-        margin-left:auto;
+        gap:10px;
 
     }
 
-    /* ---------- ナビ ---------- */
+    .icons button{
+
+        font-size:24px;
+
+    }
+
+    /* ---------- Navigation ---------- */
 
     .nav{
 
+        display:flex;
+
+        justify-content:flex-start;
+
+        gap:10px;
+
+        padding:12px;
+
         overflow-x:auto;
+
         white-space:nowrap;
+
+        -webkit-overflow-scrolling:touch;
+
+    }
+
+    .nav::-webkit-scrollbar{
+
+        display:none;
 
     }
 
     .nav a{
 
-        padding:15px;
+        flex:none;
 
-        font-size:20px;
+        padding:10px 16px;
+
+        font-size:16px;
+
+        border-radius:999px;
+
+        background:#f5f5f5;
 
     }
 
-    /* ---------- 商品一覧 ---------- */
+    /* ---------- Slider ---------- */
 
-    .product-grid{
+    .slider{
+
+        padding:15px;
+
+    }
+
+    .slider-container{
+
+        border-radius:14px;
+
+    }
+
+    .slider-button{
+
+        width:42px;
+
+        height:42px;
+
+        font-size:22px;
+
+    }
+
+    #prevBtn{
+
+        left:10px;
+
+    }
+
+    #nextBtn{
+
+        right:10px;
+
+    }
+
+    /* ---------- Product Section ---------- */
+
+    .product-section{
+
+        padding:0 15px;
+
+    }
+
+    .product-section h2{
+
+        font-size:28px;
+
+    }
+
+    /* ---------- Product List ---------- */
+
+    #product-list{
 
         grid-template-columns:repeat(2,1fr);
 
-        gap:20px;
+        gap:15px;
 
-        padding:20px;
+    }
+
+    .product-card{
+
+        border-radius:12px;
 
     }
 
     .product-card img{
 
-        width:100%;
+        height:180px;
+
+        object-fit:cover;
 
     }
 
-    /* ---------- 商品詳細 ---------- */
+    .product-info{
+
+        padding:12px;
+
+    }
+
+    .product-info h3{
+
+        font-size:15px;
+
+        height:auto;
+
+        margin-bottom:8px;
+
+    }
+
+    .product-maker{
+
+        font-size:13px;
+
+    }
+
+    .rating{
+
+        font-size:18px;
+
+    }
+
+    .price{
+
+        font-size:22px;
+
+    }
+
+    /* ---------- Detail ---------- */
 
     .detail-container{
 
         flex-direction:column;
 
-        padding:20px;
+        gap:25px;
+
+        padding:15px;
+
+        margin:15px;
 
     }
 
@@ -1529,28 +1685,97 @@ input[type="password"]::-webkit-credentials-auto-fill-button {
 
     }
 
+    .image-viewer{
+
+        height:350px;
+
+    }
+
+    .thumbnail-large{
+
+        width:65px;
+
+        height:65px;
+
+    }
+
     .detail-info{
 
         width:100%;
-
-        margin-top:30px;
 
     }
 
     .detail-info h1{
 
-        font-size:36px;
+        font-size:28px;
 
     }
 
-    /* ---------- 説明 ---------- */
+    .detail-info p{
+
+        font-size:15px;
+
+    }
+
+    .detail-info strong{
+
+        width:95px;
+
+    }
+
+    .buy-button{
+
+        height:55px;
+
+        font-size:20px;
+
+    }
+
+    /* ---------- Sections ---------- */
 
     .description,
     .developer,
     .notice,
     .reviews{
 
-        padding:25px;
+        margin:15px;
+
+        padding:20px;
+
+    }
+
+    .description h2,
+    .developer h2,
+    .notice h2,
+    .reviews h2{
+
+        font-size:22px;
+
+    }
+
+    .description p,
+    .developer p,
+    .notice p{
+
+        font-size:16px;
+
+    }
+
+    .review-card{
+
+        padding:18px;
+
+    }
+
+    .review-card h3{
+
+        font-size:20px;
+
+    }
+
+    .review-summary{
+
+        font-size:18px;
 
     }
 
