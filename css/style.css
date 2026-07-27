@@ -1778,5 +1778,53 @@ input[type="password"]::-webkit-credentials-auto-fill-button {
         font-size:18px;
 
     }
+/* ---------- レビュー ---------- */
 
+.review-user{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.review-user span{
+
+    writing-mode:horizontal-tb;
+
+    white-space:nowrap;
+
+}
+
+.verified{
+
+    writing-mode:horizontal-tb;
+
+    white-space:nowrap;
+
+    padding:4px 10px;
+
+}
+
+.review-card h3{
+
+    font-size:22px;
+
+}
+
+.review-card p{
+
+    font-size:16px;
+
+}
+
+.helpful{
+
+    font-size:14px;
+
+}
 }
