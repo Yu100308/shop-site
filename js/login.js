@@ -18,7 +18,7 @@ function login() {
     if (input === PASSWORD) {
 
         sessionStorage.setItem("login", "true");
-        location.href = "index.html";
+        location.href = "shop.html";
 
     } else {
 

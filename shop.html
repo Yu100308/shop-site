@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Shop</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!--==========================
+        Header
+    ===========================-->
+
+    <header class="header">
+
+        <div class="menu">
+            ☰
+        </div>
+
+        <div class="logo">
+            My Shop
+        </div>
+
+        <div class="search">
+
+            <input
+                type="text"
+                placeholder="作品を検索...">
+
+            <button>
+                🔍
+            </button>
+
+        </div>
+
+        <div class="icons">
+
+            <button>👤</button>
+
+            <button>❤</button>
+
+            <button>🛒</button>
+
+        </div>
+
+    </header>
+
+    <!--==========================
+        Navigation
+    ===========================-->
+
+    <nav class="nav">
+
+        <a href="#">ホーム</a>
+
+        <a href="#">新着</a>
+
+        <a href="#">ランキング</a>
+
+        <a href="#">カテゴリ</a>
+
+        <a href="#">セール</a>
+
+    </nav>
+
+    <!--==========================
+        Main
+    ===========================-->
+
+    <main>
+
+        <!--======================
+            Slider
+        ======================-->
+
+        <section class="slider">
+
+            <div class="slider-container">
+
+                <img
+                    id="slider-image"
+                    src="images/banner/banner1.png"
+                    alt="Banner">
+
+                <button
+                    id="prevBtn"
+                    class="slider-button">
+
+                    ❮
+
+                </button>
+
+                <button
+                    id="nextBtn"
+                    class="slider-button">
+
+                    ❯
+
+                </button>
+
+                <div class="slider-dots">
+
+                    <span class="dot active"></span>
+
+                    <span class="dot"></span>
+
+                    <span class="dot"></span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!--======================
+            Products
+        ======================-->
+
+        <section class="product-section">
+
+            <h2>
+
+                🔥 おすすめ作品
+
+            </h2>
+
+            <div id="product-list">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/slider.js"></script>
+
+    <script src="js/products.js"></script>
+
+    <script src="js/app.js"></script>
+
+</body>
+<script>
+
+if(
+sessionStorage.getItem("login")
+!=="true"
+){
+
+location.href="login.html";
+
+}
+
+</script>
+</html>

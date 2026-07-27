@@ -7,156 +7,76 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Shop</title>
+    <title>My Shop ログイン</title>
 
     <link rel="stylesheet" href="css/style.css">
 
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 </head>
 
-<body>
+<body class="login-page">
 
-    <!--==========================
-        Header
-    ===========================-->
+    <div class="login-box">
 
-    <header class="header">
+        <h1>My Shop</h1>
 
-        <div class="menu">
-            ☰
-        </div>
+        <p class="login-warning">
+            🔞 <strong>18歳未満の方は利用できません。</strong>
+        </p>
 
-        <div class="logo">
-            My Shop
-        </div>
+        <p class="login-message">
+            このサイトには成人向けコンテンツが含まれます。<br>
+            18歳未満の方の閲覧はご遠慮ください。
+        </p>
 
-        <div class="search">
+        <label class="age-check">
 
             <input
-                type="text"
-                placeholder="作品を検索...">
+                type="checkbox"
+                id="ageCheck">
 
-            <button>
-                🔍
+            <span>私は18歳以上です</span>
+
+        </label>
+
+        <div class="password-box">
+
+            <input
+                type="password"
+                id="password"
+                placeholder="パスワード">
+
+            <button
+                type="button"
+                class="toggle-password"
+                onclick="togglePassword()">
+
+                <i
+    id="eyeIcon"
+    class="fa-solid fa-eye-slash">
+</i>
+
             </button>
 
         </div>
 
-        <div class="icons">
+        <button
+            class="login-button"
+            onclick="login()">
 
-            <button>👤</button>
+            ログイン
 
-            <button>❤</button>
+        </button>
 
-            <button>🛒</button>
+        <p id="error"></p>
 
-        </div>
+    </div>
 
-    </header>
-
-    <!--==========================
-        Navigation
-    ===========================-->
-
-    <nav class="nav">
-
-        <a href="#">ホーム</a>
-
-        <a href="#">新着</a>
-
-        <a href="#">ランキング</a>
-
-        <a href="#">カテゴリ</a>
-
-        <a href="#">セール</a>
-
-    </nav>
-
-    <!--==========================
-        Main
-    ===========================-->
-
-    <main>
-
-        <!--======================
-            Slider
-        ======================-->
-
-        <section class="slider">
-
-            <div class="slider-container">
-
-                <img
-                    id="slider-image"
-                    src="images/banner/banner1.png"
-                    alt="Banner">
-
-                <button
-                    id="prevBtn"
-                    class="slider-button">
-
-                    ❮
-
-                </button>
-
-                <button
-                    id="nextBtn"
-                    class="slider-button">
-
-                    ❯
-
-                </button>
-
-                <div class="slider-dots">
-
-                    <span class="dot active"></span>
-
-                    <span class="dot"></span>
-
-                    <span class="dot"></span>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!--======================
-            Products
-        ======================-->
-
-        <section class="product-section">
-
-            <h2>
-
-                🔥 おすすめ作品
-
-            </h2>
-
-            <div id="product-list">
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <script src="js/slider.js"></script>
-
-    <script src="js/products.js"></script>
-
-    <script src="js/app.js"></script>
+    <script src="js/login.js"></script>
 
 </body>
-<script>
 
-if(
-sessionStorage.getItem("login")
-!=="true"
-){
-
-location.href="login.html";
-
-}
-
-</script>
 </html>
