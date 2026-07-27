@@ -15,6 +15,8 @@ const products = [
         price: "¥2,434",
         rating: 5,
 
+    creator: "いたばし",
+        
         images: [
             "images/products/product1/main.PNG",
             "images/products/product1/ss1.jpg"
@@ -129,6 +131,13 @@ body:"ここに本文。"
         price: "¥2,280",
         rating: 4,
 
+    creator: "R茶",
+
+    links: {
+        x: "https://x.com/rgrey_cha?s=11&t=K6LRbolvMASsXsuo_WzJPA",
+        pictbland: "https://pictbland.net/rgrey_tea"
+    },
+
         images: [
             "images/products/product2/main.png",
             "images/products/product2/ss1.png",
@@ -240,6 +249,8 @@ body:"ここに本文。"
         price: "¥10,800",
         rating: 5,
 
+            creator: "㊙",
+
         images: [
             "images/products/product3/main.PNG",
             "images/products/product3/ss1.png"
@@ -251,7 +262,81 @@ body:"ここに本文。"
 developerComment:
 `初めの方をキツくすることで彼の処女さを表現し、奥にいくにつれて柔らかめな素材にし、ふわふわした密着感を出すことで彼の包容力を表現致しました。`,
 notice:
-`特になし`
+`特になし`,
+
+reviews:[
+{
+title:"レビュータイトル",
+user:"ユーザーネーム",
+stars:5,
+date:"2025/03/20",
+verified:true,
+helpful:18,
+body:"ここに本文。"
+},
+
+{
+title:"レビュータイトル",
+user:"ユーザーネーム",
+stars:4,
+date:"2025/03/17",
+verified:true,
+helpful:12,
+body:"ここに本文。"
+},
+
+{
+title:"レビュータイトル",
+user:"ユーザーネーム",
+stars:1,
+date:"2025/03/20",
+verified:true,
+helpful:7,
+body:"ここに本文。"
+},
+
+{
+title:"レビュータイトル",
+user:"ユーザーネーム",
+stars:2,
+date:"2025/03/20",
+verified:true,
+helpful:18,
+body:"ここに本文。"
+},
+
+{
+title:"レビュータイトル",
+user:"ユーザーネーム",
+stars:3,
+date:"2025/03/20",
+verified:true,
+helpful:18,
+body:"ここに本文。"
+},
+
+{
+title:"レビュータイトル",
+user:"ユーザーネーム",
+stars:4,
+date:"2025/03/20",
+verified:true,
+helpful:18,
+body:"ここに本文。"
+},
+
+{
+title:"レビュータイトル",
+user:"ユーザーネーム",
+stars:0,
+date:"2025/03/20",
+verified:true,
+helpful:18,
+body:"ここに本文。"
+},
+
+]
+
     },
 
     {
@@ -269,6 +354,13 @@ notice:
         depth: "150mm",
         price: "¥5,108",
         rating: 5,
+
+            creator: "サンマスター",
+
+    links: {
+        x: "https://x.com/888yunko?s=11",
+        pictbland: "https://pictbland.net/yunko100308"
+    },
 
         images: [
             "images/products/product4/main.png",
@@ -379,6 +471,8 @@ body:"ここに本文。"
         depth: "95mm",
         price: "¥7,500",
         rating: 5,
+
+            creator: "イカ焼き",
 
         images: [
             "images/products/product5/main.png",
@@ -502,6 +596,13 @@ body:"ここに本文。"
         price: "¥2,750",
         rating: 4,
 
+     creator: "最下層",
+
+    links: {
+        x: "https://twitter.com/hame_hame_club",
+        pictbland: "https://pictbland.net/hamehame"
+    },
+
         images: [
             "images/products/product6/main.png",
             "images/products/product6/ss1.png",
@@ -614,6 +715,8 @@ body:"ここに本文。"
         price: "¥2,250",
         rating: 5,
 
+            creator: "予備軍",
+
         images: [
             "images/products/product7/main.png",
             "images/products/product7/ss1.jpg",
@@ -721,6 +824,13 @@ body:"ここに本文。"
         depth: "100mm",
         price: "¥1,080,000",
         rating: 4,
+
+      creator: "たたら",
+
+    links: {
+        x: "https://x.com/UAmXV1Et2A77777?t=tm5r3T3asnq5ZWIb-5e43w&s=09",
+        pictbland: "https://pictbland.net/Konnwann38"
+    },
 
         images: [
             "images/products/product8/main.png",

@@ -60,6 +60,40 @@ if (!product) {
     document.getElementById("detail-developer").textContent =
         product.developerComment || "";
 
+// ==========================
+// 制作者情報
+// ==========================
+
+const creator = document.getElementById("detail-creator");
+const x = document.getElementById("creator-x");
+const pict = document.getElementById("creator-pictbland");
+const linksBox = document.querySelector(".creator-links");
+
+creator.textContent = product.creator || "";
+
+let hasLink = false;
+
+if (product.links?.x) {
+    x.href = product.links.x;
+    x.style.display = "inline-flex";
+    hasLink = true;
+} else {
+    x.style.display = "none";
+}
+
+if (product.links?.pictbland) {
+    pict.href = product.links.pictbland;
+    pict.style.display = "inline-flex";
+    hasLink = true;
+} else {
+    pict.style.display = "none";
+}
+
+// リンクが1つも無ければボタンを非表示
+if (!hasLink) {
+    linksBox.style.display = "none";
+}
+
     // ==========================
     // 注意事項
     // ==========================

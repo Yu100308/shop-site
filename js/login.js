@@ -1,5 +1,5 @@
 // 正しいパスワード
-const PASSWORD = "1234";
+const PASSWORD = "27411558";
 
 // ログイン処理
 function login() {
