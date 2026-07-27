@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>商品詳細</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="menu">☰</div>
+
+    <div class="logo">My Shop</div>
+
+    <div class="search">
+
+        <input
+            type="text"
+            placeholder="作品を検索...">
+
+        <button>🔍</button>
+
+    </div>
+
+    <div class="icons">
+
+        <button>👤</button>
+
+        <button>❤</button>
+
+        <button>🛒</button>
+
+    </div>
+
+</header>
+
+<nav class="nav">
+
+    <a href="index.html">ホーム</a>
+    <a href="#">新着</a>
+    <a href="#">ランキング</a>
+    <a href="#">カテゴリ</a>
+    <a href="#">セール</a>
+
+</nav>
+
+<main>
+
+    <div class="back-area">
+
+        <a
+            href="index.html"
+            class="back-button">
+
+            ← 商品一覧へ戻る
+
+        </a>
+
+    </div>
+
+    <!-- 商品情報 -->
+
+    <section class="detail-container">
+
+        <!-- 左側 -->
+
+        <div class="detail-image">
+
+            <div class="image-viewer">
+
+                <button
+                    id="prev-image"
+                    class="image-arrow">
+
+                    ❮
+
+                </button>
+
+                <img
+                    id="detail-image"
+                    src=""
+                    alt="商品画像">
+
+                <button
+                    id="next-image"
+                    class="image-arrow">
+
+                    ❯
+
+                </button>
+
+            </div>
+
+            <p class="zoom-text">
+
+                画像をクリックして拡大
+
+            </p>
+
+            <div
+                id="thumbnail-list"
+                class="thumbnail-list">
+
+            </div>
+
+        </div>
+
+        <!-- 右側 -->
+
+        <div class="detail-info">
+
+            <h1 id="detail-title"></h1>
+
+            <p>
+
+                <strong>発売日：</strong>
+
+                <span id="detail-release"></span>
+
+            </p>
+
+            <p>
+
+                <strong>品番：</strong>
+
+                <span id="detail-code"></span>
+
+            </p>
+
+            <p>
+
+                <strong>メーカー：</strong>
+
+                <span id="detail-maker"></span>
+
+            </p>
+
+            <p>
+
+                <strong>ジャンル：</strong>
+
+                <span id="detail-genre"></span>
+
+            </p>
+
+            <p>
+
+                <strong>原産国：</strong>
+
+                <span id="detail-country"></span>
+
+            </p>
+
+            <p>
+
+                <strong>付属品：</strong>
+
+                <span id="detail-accessories"></span>
+
+            </p>
+
+            <p>
+
+                <strong>商品の重量：</strong>
+
+                <span id="detail-weight"></span>
+
+            </p>
+
+<p>
+
+    <strong>サイズ：</strong>
+
+    <span id="detail-size"></span>
+
+</p>
+
+            <p
+                id="detail-rating"
+                class="detail-rating">
+
+            </p>
+
+            <h2
+                id="detail-price"
+                class="price">
+
+            </h2>
+
+            <button class="buy-button">
+
+                購入する
+
+            </button>
+
+        </div>
+
+    </section>
+
+<section class="description">
+
+    <h2>商品情報</h2>
+
+    <p id="detail-description"></p>
+
+</section>
+
+<section class="developer">
+
+    <h2>開発者の声</h2>
+
+    <p id="detail-developer"></p>
+
+</section>
+
+<section class="notice">
+
+    <h2>注意事項</h2>
+
+    <p id="detail-notice"></p>
+
+</section>
+
+<section class="reviews">
+
+    <h2>レビュー</h2>
+
+    <div class="review-summary">
+
+        <span id="review-average"></span>
+
+        <span id="review-count"></span>
+
+    </div>
+
+    <div id="review-list"></div>
+
+</section>
+
+</main>
+
+<!-- 拡大画像 -->
+
+<div
+    id="image-modal"
+    class="image-modal">
+
+    <span
+        id="close-modal">
+
+        &times;
+
+    </span>
+
+    <img
+        id="modal-image"
+        src=""
+        alt="拡大画像">
+
+</div>
+
+<script src="js/products.js"></script>
+<script src="js/product.js"></script>
+
+</body>
+
+</html>
