@@ -1437,3 +1437,121 @@ input[type="password"]::-webkit-credentials-auto-fill-button {
     text-decoration:underline;
 
 }
+/* =========================
+   スマホ対応
+========================= */
+
+@media screen and (max-width: 768px){
+
+    /* ---------- ヘッダー ---------- */
+
+    .header{
+
+        flex-wrap:wrap;
+        gap:10px;
+        padding:15px;
+
+    }
+
+    .logo{
+
+        font-size:40px;
+
+    }
+
+    .search{
+
+        order:3;
+        width:100%;
+
+    }
+
+    .search input{
+
+        font-size:18px;
+
+    }
+
+    .icons{
+
+        margin-left:auto;
+
+    }
+
+    /* ---------- ナビ ---------- */
+
+    .nav{
+
+        overflow-x:auto;
+        white-space:nowrap;
+
+    }
+
+    .nav a{
+
+        padding:15px;
+
+        font-size:20px;
+
+    }
+
+    /* ---------- 商品一覧 ---------- */
+
+    .product-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:20px;
+
+        padding:20px;
+
+    }
+
+    .product-card img{
+
+        width:100%;
+
+    }
+
+    /* ---------- 商品詳細 ---------- */
+
+    .detail-container{
+
+        flex-direction:column;
+
+        padding:20px;
+
+    }
+
+    .detail-image{
+
+        width:100%;
+
+    }
+
+    .detail-info{
+
+        width:100%;
+
+        margin-top:30px;
+
+    }
+
+    .detail-info h1{
+
+        font-size:36px;
+
+    }
+
+    /* ---------- 説明 ---------- */
+
+    .description,
+    .developer,
+    .notice,
+    .reviews{
+
+        padding:25px;
+
+    }
+
+}
