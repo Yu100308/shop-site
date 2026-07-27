@@ -1416,3 +1416,24 @@ input[type="password"]::-webkit-credentials-auto-fill-button {
     visibility: hidden;
     display: none !important;
 }
+.back-link,
+.back-link:link,
+.back-link:visited{
+
+    color:#d80000;
+
+    text-decoration:none;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+.back-link:hover{
+
+    color:#ff3333;
+
+    text-decoration:underline;
+
+}
