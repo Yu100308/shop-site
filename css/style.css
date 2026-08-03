@@ -290,6 +290,17 @@ body{
     transform:translateY(-50%) scale(1.08);
 
 }
+.slider-track{
+    display:flex;
+    transition:transform .5s ease;
+}
+
+.slider-track img{
+    width:100%;
+    flex:0 0 100%;
+    object-fit:cover;
+    display:block;
+}
 
 #prevBtn{
 

@@ -16,6 +16,10 @@ const products = [
         rating: 5,
 
     creator: "いたばし",
+
+    links: {
+        pictbland: "https://pictbland.net/shinagawadachi"
+    },
         
         images: [
             "images/products/product1/main.PNG",
@@ -834,7 +838,9 @@ body:"ここに本文。"
 
         images: [
             "images/products/product8/main.png",
-            "images/products/product8/ss1.png"
+            "images/products/product8/ss1.png",
+            "images/products/product8/ss2.png",
+            "images/products/product8/ss3.png"
         ],
 
         description:

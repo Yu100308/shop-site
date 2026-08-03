@@ -1,73 +1,58 @@
-const images = [
-
-    "images/banner/banner1.png",
-
-    "images/banner/banner2.png",
-
-    "images/banner/banner3.png"
-
-];
-
-let current = 0;
-
-const sliderImage = document.getElementById("slider-image");
-
+const track = document.getElementById("slider-track");
 const prevBtn = document.getElementById("prevBtn");
-
 const nextBtn = document.getElementById("nextBtn");
-
 const dots = document.querySelectorAll(".dot");
 
-function showSlide(index){
+const slides = Array.from(track.children);
+const total = slides.length;          // 本物のスライド数(3)
+const slideCount = total + 2;         // クローン込みの総数(5)
 
-    current = index;
+// 先頭の前に「最後のスライドのクローン」、末尾に「最初のスライドのクローン」を追加
+const firstClone = slides[0].cloneNode(true);
+const lastClone = slides[total - 1].cloneNode(true);
+track.appendChild(firstClone);
+track.insertBefore(lastClone, slides[0]);
 
-    sliderImage.src = images[current];
+let current = 1; // クローンの分だけ +1 したところが「本物の1枚目」
 
-    dots.forEach(dot=>dot.classList.remove("active"));
-
-    dots[current].classList.add("active");
-
+// 実際の(クローンではない)スライド番号を返す
+function getRealIndex(index){
+    if (index === 0) return total - 1;
+    if (index === slideCount - 1) return 0;
+    return index - 1;
 }
 
-nextBtn.addEventListener("click",()=>{
+function updateDots(realIndex){
+    dots.forEach(dot => dot.classList.remove("active"));
+    dots[realIndex].classList.add("active");
+}
 
-    current++;
+function goToSlide(index, withTransition = true){
+    track.style.transition = withTransition ? "transform .5s ease" : "none";
+    current = index;
+    track.style.transform = `translateX(-${current * 100}%)`;
+    updateDots(getRealIndex(index));
+}
 
-    if(current>=images.length){
-
-        current=0;
-
+// 端のクローンに着いたら、アニメなしで本物の位置へワープ
+track.addEventListener("transitionend", () => {
+    if (current === 0){
+        goToSlide(total, false);       // 先頭クローン → 本物の最後尾
+    } else if (current === slideCount - 1){
+        goToSlide(1, false);           // 末尾クローン → 本物の先頭
     }
-
-    showSlide(current);
-
 });
 
-prevBtn.addEventListener("click",()=>{
+nextBtn.addEventListener("click", () => goToSlide(current + 1));
+prevBtn.addEventListener("click", () => goToSlide(current - 1));
 
-    current--;
-
-    if(current<0){
-
-        current=images.length-1;
-
-    }
-
-    showSlide(current);
-
+dots.forEach((dot, i) => {
+    dot.addEventListener("click", () => goToSlide(i + 1));
 });
 
-setInterval(()=>{
+let autoSlide = setInterval(() => {
+    goToSlide(current + 1);
+}, 4000);
 
-    current++;
-
-    if(current>=images.length){
-
-        current=0;
-
-    }
-
-    showSlide(current);
-
-},5000);
+// 初期表示(アニメなしでセット)
+goToSlide(1, false);
