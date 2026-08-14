@@ -51,8 +51,41 @@ if (!product) {
     document.getElementById("detail-price").textContent =
         product.price;
 
-    document.getElementById("detail-rating").textContent =
-        "★".repeat(product.rating);
+    // ==========================
+// レビュー平均評価
+// ==========================
+
+let averageRating = 0;
+
+if (
+    product.reviews &&
+    product.reviews.length > 0
+) {
+
+    const totalStars =
+        product.reviews.reduce(
+            (sum, review) => sum + Number(review.stars || 0),
+            0
+        );
+
+    averageRating =
+        totalStars / product.reviews.length;
+
+}
+
+const starPercentage =
+    (averageRating / 5) * 100;
+
+
+document.getElementById("detail-rating").innerHTML = `
+
+    <span
+        class="product-average-stars"
+        style="--rating:${starPercentage}%;">
+        ★★★★★
+    </span>
+
+`;
 
     document.getElementById("detail-description").innerHTML =
     product.description || "";
@@ -121,8 +154,9 @@ if(reviewList){
         product.reviews.reduce((a,b)=>a+b.stars,0)
         /product.reviews.length;
 
-    average.textContent=
-        "★★★★★ "+avg.toFixed(1);
+    average.innerHTML =
+    `<span class="average-stars" style="--rating:${avg};">★★★★★</span> ` +
+    avg.toFixed(1);
 
     count.textContent=
         "（"+product.reviews.length+"件）";

@@ -15,7 +15,49 @@ products.forEach(product => {
 
     });
 
-    const stars = "★".repeat(product.rating);
+
+    // ==========================
+    // レビュー平均を計算
+    // ==========================
+
+    let averageRating = 0;
+
+    if (
+        product.reviews &&
+        product.reviews.length > 0
+    ) {
+
+        const totalStars =
+            product.reviews.reduce(
+                (sum, review) => sum + Number(review.stars || 0),
+                0
+            );
+
+        averageRating =
+            totalStars / product.reviews.length;
+
+    }
+
+
+    // ==========================
+    // 星を表示
+    // ==========================
+
+    const starPercentage =
+        (averageRating / 5) * 100;
+
+    const stars = `
+        <span
+            class="product-average-stars"
+            style="--rating:${starPercentage}%;">
+            ★★★★★
+        </span>
+    `;
+
+
+    // ==========================
+    // 商品カード
+    // ==========================
 
     card.innerHTML = `
 
@@ -48,6 +90,7 @@ products.forEach(product => {
         </div>
 
     `;
+
 
     productList.appendChild(card);
 

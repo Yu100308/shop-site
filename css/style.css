@@ -1453,7 +1453,19 @@ input[type="password"]::-webkit-credentials-auto-fill-button {
 ========================================== */
 
 @media screen and (max-width:768px){
+.review-card p {
 
+        max-width:100%;
+
+        white-space:normal;
+
+        overflow-wrap:break-word;
+
+        word-break:normal;
+
+        line-height:1.8;
+
+    }
     body{
 
         overflow-x:hidden;
@@ -1989,5 +2001,60 @@ input[type="password"]::-webkit-credentials-auto-fill-button {
     background:#d80000;
 
     color:white;
+
+}
+/* =========================
+   レビュー本文の改行
+========================= */
+
+.review-card p {
+
+    white-space: normal;
+
+    overflow-wrap: break-word;
+
+    word-break: normal;
+
+    line-height: 1.8;
+
+    max-width: 1200px;
+
+}
+.average-stars {
+    display: inline-block;
+    font-size: 1em;
+    letter-spacing: 0;
+    background: linear-gradient(
+        90deg,
+        #ffad00 calc(var(--rating) / 5 * 100%),
+        #ccc calc(var(--rating) / 5 * 100%)
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+/* =========================
+   商品一覧の平均レビュー
+========================= */
+
+.product-average-stars {
+
+    display: inline-block;
+
+    font-size: 1em;
+
+    letter-spacing: 0;
+
+    background: linear-gradient(
+        90deg,
+        #ffad00 var(--rating),
+        #cccccc var(--rating)
+    );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
 
 }
