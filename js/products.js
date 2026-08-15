@@ -666,8 +666,8 @@ body:`ハメハメカンパニーさんの新作！<br>
 },
 
 {
-title:"レビュータイトル",
-user:"New Asshole New World",
+title:"New Asshole New World",
+user:"生粋のオナホーラー",
 stars:4,
 date:"2024/07/25",
 verified:true,
